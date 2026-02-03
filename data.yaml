@@ -1,0 +1,7 @@
+%%writefile data.yaml
+train: dataset/images/train
+val: dataset/images/val
+
+names:
+  0: fire
+  1: smoke
